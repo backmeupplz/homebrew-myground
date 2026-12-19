@@ -1,30 +1,30 @@
 class Myground < Formula
   desc "Self-hosting platform — hold your ground"
   homepage "https://github.com/backmeupplz/myground"
-  version "0.1.117"
+  version "0.1.118"
   license "MIT"
 
   depends_on "docker" => :recommended
 
   on_macos do
     on_intel do
-      url "https://github.com/backmeupplz/myground/releases/download/v0.1.117/myground-x86_64-apple-darwin"
-      sha256 "303b024faa6458b89428ff8c808ff653fe94198b27e339dbc93fde7a2f93f849"
+      url "https://github.com/backmeupplz/myground/releases/download/v0.1.118/myground-x86_64-apple-darwin"
+      sha256 "11290dbef085be670ec6557489e6dabf1927cf52ced68e1f4a813981e08876d8"
     end
     on_arm do
-      url "https://github.com/backmeupplz/myground/releases/download/v0.1.117/myground-aarch64-apple-darwin"
-      sha256 "7c31a640f68fd58e96c322fe9d18b2acdc2f519fa73646a46298ed60461aed56"
+      url "https://github.com/backmeupplz/myground/releases/download/v0.1.118/myground-aarch64-apple-darwin"
+      sha256 "504e7ce0b05d2f5997eae81bd25d1c39b16e93dba4281880e0f21e2834805f71"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/backmeupplz/myground/releases/download/v0.1.117/myground-x86_64-unknown-linux-gnu"
-      sha256 "fe5e8f57059be4761ae095abb300746d7161886ef508d45a202626e0bb484caf"
+      url "https://github.com/backmeupplz/myground/releases/download/v0.1.118/myground-x86_64-unknown-linux-gnu"
+      sha256 "9768d3d84dc8f720b58bda0fac9081bbc0fd95194c0a159761b5dc85f19f1eec"
     end
     on_arm do
-      url "https://github.com/backmeupplz/myground/releases/download/v0.1.117/myground-aarch64-unknown-linux-gnu"
-      sha256 "4589a5efe85aa146774cd028de9165ba1e9b14768c815c36d3855a8672998f38"
+      url "https://github.com/backmeupplz/myground/releases/download/v0.1.118/myground-aarch64-unknown-linux-gnu"
+      sha256 "6a5dbd3b3b932f18770075725c4844b01eac4d705cccbaba793fd3218d568882"
     end
   end
 
